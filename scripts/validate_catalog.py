@@ -46,6 +46,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--keytune', type=Path, required=True)
     parser.add_argument('--catalog', type=Path, default=Path('catalog.json'))
+    parser.add_argument('--require-api-major', type=int)
     args = parser.parse_args()
     root = Path(__file__).resolve().parents[1]
     document = json.loads(args.catalog.read_text(encoding='utf-8'))
@@ -66,6 +67,11 @@ def main():
     entries = marketplace.parse_catalog(json.dumps(document))
 
     profiles = {entry["id"]: entry for entry in document["plugins"]}
+    if args.require_api_major is not None:
+        for entry in document["plugins"]:
+            version = entry.get("api_version")
+            if version is None or numeric_version(version, 2)[0] != args.require_api_major:
+                raise ValueError(f"{entry['id']}: perfil não pertence à versão deste catálogo")
 
     with tempfile.TemporaryDirectory(prefix='keytune-catalog-') as temporary:
         directory = Path(temporary)

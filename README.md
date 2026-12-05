@@ -1,6 +1,6 @@
 # KeyTune plugins
 
-Public community catalog for the KeyTune marketplace. The player reads `catalog.json` from the `main` branch.
+Public community catalog for the KeyTune marketplace. The legacy Windows client reads `catalog.json` from the `main` branch. That feed stays on API 2. A separate `catalog-v3.json` feed is reserved for clients that understand API 3 and the compatibility profile, and starts empty. A newer client must not fall back to the legacy feed when the new one is missing.
 
 ## Install
 
