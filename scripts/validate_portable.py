@@ -149,11 +149,14 @@ def validate_provenance(document, entries):
         raw_url = f"https://raw.githubusercontent.com/{record['repository']}/{record['source_commit']}/packages/{asset}"
         if (len(repository) != 2 or not all(REPOSITORY_PART.fullmatch(segment) for segment in repository)
             or any(segment.endswith(".") for segment in repository)
-            or not RELEASE_TAG.fullmatch(record["tag"])
+            or not (
+                (entry["download_url"] == release_url and RELEASE_TAG.fullmatch(record["tag"]))
+                or (entry["download_url"] == raw_url and record["tag"] == "")
+            )
             or not FULL_COMMIT.fullmatch(record["source_commit"])
             or record["asset"] != asset or record["sha256"] != entry["sha256"]
             or record["repository"].lower() != "ed-fe/keytune-plugins"
-            or entry["download_url"] not in {release_url, raw_url}):
+            ):
             raise ValidationError(f"{plugin_id}: URL, pacote ou SHA-256 diverge da procedência revisada")
     return records
 
