@@ -1,7 +1,7 @@
 {
   "id": "org.keytune.now-playing-example",
   "name": "Exemplo: faixa atual",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "api_version": "3.0",
   "minimum_keytune_version": "2.6.0",
   "entrypoint": "plugin.mjs",
@@ -10,7 +10,13 @@
   "license": "MIT",
   "isolation": "sandbox",
   "runtime": "javascript",
-  "platforms": ["android"],
-  "permissions": ["playback.read", "ui.view"],
+  "platforms": [
+    "windows",
+    "android"
+  ],
+  "permissions": [
+    "playback.read",
+    "ui.view"
+  ],
   "network_origins": []
 }
