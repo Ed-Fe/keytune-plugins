@@ -63,7 +63,7 @@ Reviewers verify the release/tag-to-commit relationship and that the artifact
 was built from that reviewed source before accepting a record. The offline
 gate checks that this review record's GitHub release asset URL and SHA-256
 match the catalog and the local bytes. For a pinned raw URL use the same
-`source_commit` in the URL and put the archive in `packages/`. This check
+`source_commit` in the URL, use an empty `tag`, and put the archive in `packages/`. This check
 neither contacts GitHub nor verifies
 a signature, attestation, or the remote tag by itself. Such matching does not
 make a plugin safe or eligible to activate.

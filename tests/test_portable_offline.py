@@ -72,9 +72,10 @@ class OfflineValidationTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn(message, result.stderr)
 
-    def test_current_public_document_and_provenance_are_empty(self):
-        self.assertEqual(validate_feed(load_document(ROOT / "catalog-v3.json")), [])
-        self.assertEqual(validate_provenance(load_document(ROOT / "portable-provenance.json"), []), {})
+    def test_current_public_document_and_provenance_match(self):
+        entries = validate_feed(load_document(ROOT / "catalog-v3.json"))
+        records = validate_provenance(load_document(ROOT / "portable-provenance.json"), entries)
+        self.assertEqual(set(records), {entry["id"] for entry in entries})
 
     def test_candidate_works_offline_without_executing_the_module(self):
         self.write()

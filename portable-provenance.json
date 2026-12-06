@@ -1,4 +1,19 @@
 {
   "schema_version": 1,
-  "artifacts": {}
+  "artifacts": {
+    "org.keytune.listening-time": {
+      "repository": "Ed-Fe/keytune-plugins",
+      "tag": "",
+      "source_commit": "4f8b265d11689af97a442f94bc2db4d950a29316",
+      "asset": "org.keytune.listening-time-1.0.0.ktplugin",
+      "sha256": "0aa17c278e9b2fdf251ec86712f321cf79f9dc063550fb49f9756d118ce0aba6"
+    },
+    "org.keytune.now-playing-example": {
+      "repository": "Ed-Fe/keytune-plugins",
+      "tag": "",
+      "source_commit": "4f8b265d11689af97a442f94bc2db4d950a29316",
+      "asset": "org.keytune.now-playing-example-2.0.0.ktplugin",
+      "sha256": "3686328136c57dfcee906f2cd9e460e3a72c3b4f26373c952736619f5e98dcaa"
+    }
+  }
 }

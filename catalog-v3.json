@@ -1,4 +1,37 @@
 {
   "schema_version": 1,
-  "plugins": []
+  "plugins": [
+    {
+      "id": "org.keytune.listening-time",
+      "name": "Calculadora de tempo de escuta",
+      "version": "1.0.0",
+      "description": "Calcule quanto tempo leva para ouvir um episódio ou audiolivro na velocidade escolhida.",
+      "author": "Projeto KeyTune",
+      "runtime": "javascript",
+      "platforms": [
+        "android"
+      ],
+      "api_version": "3.0",
+      "minimum_keytune_version": "2.6.0",
+      "homepage": "https://github.com/Ed-Fe/keytune-plugins/tree/4f8b265d11689af97a442f94bc2db4d950a29316/examples/listening-time",
+      "download_url": "https://raw.githubusercontent.com/Ed-Fe/keytune-plugins/4f8b265d11689af97a442f94bc2db4d950a29316/packages/org.keytune.listening-time-1.0.0.ktplugin",
+      "sha256": "0aa17c278e9b2fdf251ec86712f321cf79f9dc063550fb49f9756d118ce0aba6"
+    },
+    {
+      "id": "org.keytune.now-playing-example",
+      "name": "Exemplo: faixa atual",
+      "version": "2.0.0",
+      "description": "Confira o título, o artista e o estado da reprodução sem sair da tela do plugin.",
+      "author": "Projeto KeyTune",
+      "runtime": "javascript",
+      "platforms": [
+        "android"
+      ],
+      "api_version": "3.0",
+      "minimum_keytune_version": "2.6.0",
+      "homepage": "https://github.com/Ed-Fe/keytune-plugins/tree/4f8b265d11689af97a442f94bc2db4d950a29316/examples/now-playing-portable",
+      "download_url": "https://raw.githubusercontent.com/Ed-Fe/keytune-plugins/4f8b265d11689af97a442f94bc2db4d950a29316/packages/org.keytune.now-playing-example-2.0.0.ktplugin",
+      "sha256": "3686328136c57dfcee906f2cd9e460e3a72c3b4f26373c952736619f5e98dcaa"
+    }
+  ]
 }
