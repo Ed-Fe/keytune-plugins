@@ -1,0 +1,15 @@
+{
+  "id": "org.keytune.listening-time",
+  "name": "Calculadora de tempo de escuta",
+  "version": "1.0.0",
+  "author": "Projeto KeyTune",
+  "description": "Calcule quanto tempo leva para ouvir um episódio ou audiolivro na velocidade escolhida.",
+  "api_version": "3.0",
+  "minimum_keytune_version": "2.6.0",
+  "entrypoint": "plugin.mjs",
+  "runtime": "javascript",
+  "platforms": ["android"],
+  "isolation": "sandbox",
+  "permissions": ["ui.view"],
+  "network_origins": []
+}

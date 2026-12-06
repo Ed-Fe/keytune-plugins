@@ -1,0 +1,16 @@
+{
+  "id": "org.keytune.now-playing-example",
+  "name": "Exemplo: faixa atual",
+  "version": "2.0.0",
+  "api_version": "3.0",
+  "minimum_keytune_version": "2.6.0",
+  "entrypoint": "plugin.mjs",
+  "author": "Projeto KeyTune",
+  "description": "Confira o título, o artista e o estado da reprodução sem sair da tela do plugin.",
+  "license": "MIT",
+  "isolation": "sandbox",
+  "runtime": "javascript",
+  "platforms": ["android"],
+  "permissions": ["playback.read", "ui.view"],
+  "network_origins": []
+}
