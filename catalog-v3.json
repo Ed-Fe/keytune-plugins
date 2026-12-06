@@ -4,34 +4,36 @@
     {
       "id": "org.keytune.listening-time",
       "name": "Calculadora de tempo de escuta",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "description": "Calcule quanto tempo leva para ouvir um episódio ou audiolivro na velocidade escolhida.",
       "author": "Projeto KeyTune",
       "runtime": "javascript",
       "platforms": [
+        "windows",
         "android"
       ],
       "api_version": "3.0",
       "minimum_keytune_version": "2.6.0",
-      "homepage": "https://github.com/Ed-Fe/keytune-plugins/tree/4f8b265d11689af97a442f94bc2db4d950a29316/examples/listening-time",
-      "download_url": "https://raw.githubusercontent.com/Ed-Fe/keytune-plugins/4f8b265d11689af97a442f94bc2db4d950a29316/packages/org.keytune.listening-time-1.0.0.ktplugin",
-      "sha256": "0aa17c278e9b2fdf251ec86712f321cf79f9dc063550fb49f9756d118ce0aba6"
+      "homepage": "https://github.com/Ed-Fe/keytune-plugins/tree/74fdf3992942347d34c51432bcbddc27abd5367c/examples/listening-time",
+      "download_url": "https://raw.githubusercontent.com/Ed-Fe/keytune-plugins/74fdf3992942347d34c51432bcbddc27abd5367c/packages/org.keytune.listening-time-1.0.1.ktplugin",
+      "sha256": "f2215baea7ddd1f6654748f92f4bbe89f00ebc69403478f17337a2efd96c353b"
     },
     {
       "id": "org.keytune.now-playing-example",
       "name": "Exemplo: faixa atual",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "description": "Confira o título, o artista e o estado da reprodução sem sair da tela do plugin.",
       "author": "Projeto KeyTune",
       "runtime": "javascript",
       "platforms": [
+        "windows",
         "android"
       ],
       "api_version": "3.0",
       "minimum_keytune_version": "2.6.0",
-      "homepage": "https://github.com/Ed-Fe/keytune-plugins/tree/4f8b265d11689af97a442f94bc2db4d950a29316/examples/now-playing-portable",
-      "download_url": "https://raw.githubusercontent.com/Ed-Fe/keytune-plugins/4f8b265d11689af97a442f94bc2db4d950a29316/packages/org.keytune.now-playing-example-2.0.0.ktplugin",
-      "sha256": "3686328136c57dfcee906f2cd9e460e3a72c3b4f26373c952736619f5e98dcaa"
+      "homepage": "https://github.com/Ed-Fe/keytune-plugins/tree/74fdf3992942347d34c51432bcbddc27abd5367c/examples/now-playing-portable",
+      "download_url": "https://raw.githubusercontent.com/Ed-Fe/keytune-plugins/74fdf3992942347d34c51432bcbddc27abd5367c/packages/org.keytune.now-playing-example-2.0.1.ktplugin",
+      "sha256": "d594b981444f441709f2432f98e25cb3a582d6a5ba0e853d340f7a8e665ace5c"
     }
   ]
 }
